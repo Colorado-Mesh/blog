@@ -21,7 +21,7 @@ destination_assets_folder=assets/$3
 draft_file=$newsletter_source_folder/draft.md
 source_assets_folder=$newsletter_source_folder/assets
 date=$(date +%F)
-title="Colorado Mesh Monthly $issue_name"
+title="Colorado Mesh Monthly — $issue_name"
 
 # find the first PDF file (hopefully the ONLY PDF file)
 source_pdf_file=$(find "$newsletter_source_folder" -name '*.pdf' | head -n 1)

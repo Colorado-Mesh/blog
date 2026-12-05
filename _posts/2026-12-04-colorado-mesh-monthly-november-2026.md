@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Colorado Mesh Monthly November 2026"
+title: "Colorado Mesh Monthly — November 2026"
 date: 2026-12-04
 description: The November 2026 issue of our monthly community newsletter — protocol updates, events, gear, and more from across the Colorado mesh.
 tags:
