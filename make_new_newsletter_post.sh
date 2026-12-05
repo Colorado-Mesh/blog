@@ -10,7 +10,7 @@
 
 # show help if no arguments are given
 if [ -z "$1" ]; then
-    echo "Usage: ./make_new_newsletter_post.sh \"Issue Month Year\" <path/to/newsletter/folder> <asset/storage/path"
+    echo "Usage: ./make_new_newsletter_post.sh \"Issue Month Year\" <path/to/newsletter/folder> <asset/storage/path>"
     echo "Example: ./make_new_newsletter_post.sh \"August 2026\" newsletter_source/newsletter/issues/2026-08 newsletter/2026-08"
     exit 1
 fi
@@ -53,8 +53,10 @@ echo "---
 layout: post
 title: \"$title\"
 date: $date
-description: FILL THIS OUT
-tags: []
+description: The \"$issue_name\" issue of our monthly community newsletter — protocol updates, events, gear, and more from across the Colorado mesh.
+tags:
+  - newsletter
+  - community
 ---
 
 ">> "$path"
